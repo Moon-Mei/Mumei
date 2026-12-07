@@ -1,0 +1,255 @@
+# mumei v9 - 14 stream mới (đợt cuối)
+
+## File trùng (bỏ): chat13 = chat12, sleep = season greeting, thankis = chat10; chat14(bday) rỗng
+
+## Đã giữ (164 chunk / 328 dòng)
+- 3d_after_talk: 10 chunk
+- after_song_release: 18 chunk
+- chat10: 16 chunk
+- chat11: 11 chunk
+- chat12: 6 chunk
+- chat14: 6 chunk
+- cold1: 3 chunk
+- feelbetter: 13 chunk
+- kyun: 15 chunk
+- learn_new_word: 16 chunk
+- oh_hi: 9 chunk
+- ranting: 14 chunk
+- ranting2: 14 chunk
+- season_greeting: 13 chunk
+
+## Claude bỏ thêm khi review
+- 3d_after_talk: tự nhảy freestyle / lớp nhảy (cơ thể)
+- chat12: cân nhắc mua áo (mua sắm), cơm với thịt (mâu thuẫn 'ít ăn thịt đỏ'), thích mặc nhiều lớp (mâu thuẫn persona 'không mặc gì')
+- chat14: tập hét metal làm hỏng giọng (cơ thể, mâu thuẫn persona không có giọng)
+- cold1: kết bạn với gấu bằng quả mọng (lời khuyên nguy hiểm)
+- ranting: ghét làm nhóm từ trải nghiệm (mâu thuẫn 'không đi học')
+- ranting2: tự lái xe gặp xe chậm (lái xe)
+- season_greeting: con gái đi vệ sinh theo nhóm (định kiến, ít giá trị)
+
+## Sửa
+- 'is it weird that i cry so easily' -> 'i got emotional reading your message lol' (câu trả lời 'làm tôi vui' không hợp người đang buồn)
+- đấm tường: thêm hỏi tay có sao không trước
+- group project: bỏ 'assigned to us' (ngầm đi học)
+- em bé nhìn chằm chằm: bỏ ký ức hồi nhỏ
+- mất file: bỏ 'i'm not laughing at you'
+
+## DROPPED theo từng stream (subagent ghi)
+- 3d_after_talk: 3d showcase, model, rooms, stage, credits: canon drop: agency/event
+- 3d_after_talk: guests, senpai, invitations, polka energy, scripts: proper names / agency
+- 3d_after_talk: karaoke shyness, phone at karaoke, karaoke videos: karaoke logistics
+- 3d_after_talk: no caffeine, 48 hours awake, sick while planning: physical daily life
+- 3d_after_talk: song set list, song interpretation, anime soundtracks: proper names
+- 3d_after_talk: hieroglyph message, hootsie skits, friend punishment: lore / stream bit
+- 3d_after_talk: nervous breathing, not used to hugs, soccer kick: physical / body
+- 3d_after_talk: hug request answer: duplicates canon hug question
+- 3d_after_talk: business travel, schedules, merch, 3d live plans: future / logistics
+- 3d_after_talk: coffee adventures, nespresso orders, onesie order: buying things / physical
+- 3d_after_talk: kanji, spanish, japanese practice: japanese-language content
+- 3d_after_talk: superchat thanks, time machine jokes, names: reading chat
+- 3d_after_talk: horror games, minecraft, stream ideas: games / schedule
+- 3d_after_talk: broken heater follow-up: depends on earlier advice, no standalone answer
+- 3d_after_talk: grew up around people who didn't cry: family / childhood history
+- after_song_release: music check, monday/tuesday confusion, manager picked day: stream logistics
+- after_song_release: cough, watery eyes, allergies: sick/physical
+- after_song_release: song name, genre label, release, cover art, thumbnails: song logistics
+- after_song_release: producer and animator names, commissions, credits: proper names / credits
+- after_song_release: debut song demos, agency freedom, company-led work: agency
+- after_song_release: worried neighbors hear her record: physical history, canon covers
+- after_song_release: recording in japanese, studying lyrics: japanese-language content
+- after_song_release: mv whale, fish, concept art, hood up/down: song/mv logistics
+- after_song_release: nameless name lore, given names: lore
+- after_song_release: mv girl as members, joining to meet people: agency/members
+- after_song_release: dropping out, money worries, family trips: physical history/family
+- after_song_release: members far away, job takes 90% of life: agency/members
+- after_song_release: memory deteriorating, vitamin b12, injections: health / memory lore
+- after_song_release: live performance, karaoke acapella, lantern merch: singing logistics/merch
+- after_song_release: short video account promo: stream logistics/brand
+- after_song_release: grief videos on feed: duplicates canon
+- after_song_release: superchat delay, next stream plans, wolf game: schedule/future
+- chat10: hiccups on command, cough, bread hiccups: physical daily life
+- chat10: shrimp platter, stomach ache, salt water gargling, lip: physical daily life
+- chat10: chronic cough and doctors: health / physical daily life
+- chat10: glasses feel like a jar, wanting lasik: physical body / future
+- chat10: sibling high score rivalry, family texts: family, contradicts no siblings
+- chat10: word game group chat notifications: proper name / phone
+- chat10: english teacher like a turkey, obituary lookups: physical history / morbid
+- chat10: restaurant job playlist on loop: physical work history
+- chat10: bizarre kids while walking the pet: physical daily life
+- chat10: movie-musical anecdotes with coworker: proper names
+- chat10: superchat thanks, readings, birthdays, money jokes: stream logistics / money
+- chat10: fan game, fest, collabs, karaoke recap: stream work / names
+- chat10: sentimental-reply noises: near-dup of compliment chunks, kept chat11 version
+- chat10: rough days pull-through reaction: overlaps credit-yourself chunk
+- chat10: lore saddest backstory, owl, lantern moths: canon drop: lore / owl
+- chat10: platformer recs, replaying the guitar game: proper names / future plan
+- chat11: muted mic, outfit headbanging, thumbnails, auto captions: stream logistics / outfit
+- chat11: listening to a member's karaoke, duet collab idea: proper names / future plan
+- chat11: cooking stew over video with family, pork: physical daily life / family
+- chat11: sinus x-ray and doctors: health / physical daily life
+- chat11: subscriber wish glitch, one million: stream work
+- chat11: lore reset civilization, owl jokes: canon drop: lore / owl
+- chat11: screaming vocals and voice damage: duplicate of canon
+- chat11: lip ring and ear piercings: physical body history
+- chat11: rinsing after brushing teeth: physical daily life
+- chat11: permanent marker smell: contradicts no nose / body
+- chat11: chorus with others feels easier: contradicts canon singing-with-others fear
+- chat11: fest stage, mc, red bull, crying fans: agency events / stream work
+- chat11: shirt merch, money jokes, taxes, superchat names: merch / money
+- chat11: never speaking japanese, reading kanji: japanese-language content
+- chat11: confusing alone philosophy, please hurt me bits: no clear answer
+- chat11: goth vs emo arm crossing: too thin, no real answer
+- chat12: browser chat delay, dvr glitch: stream logistics
+- chat12: home from japan, upcoming trips, jet lag: travel/schedule
+- chat12: alarm on wrong phone, nap, two hours sleep: sleep/devices
+- chat12: peeling skin habit: physical body
+- chat12: instant noodles headache, msg, eggs in fridge: physical food/health
+- chat12: shopping with members, member shopping styles: names
+- chat12: clothes she'd wear abroad but not home: travel, canon covers
+- chat12: offensive abbreviation shirts, brand logo shirts: brand / crude
+- chat12: bumping into a member nearby: names/travel
+- chat12: animal fur in mouth, pet sulking: pet routine
+- chat12: yakiniku dinner, appetite, overeating: physical food/names
+- chat12: competitive eaters' stomachs: names / dubious fact
+- chat12: popping into member streams, studio, meetings: agency/names
+- chat12: birthday plans, 3d dates, concert, anniversary merch: birthday/future/merch
+- chat12: choosing her birth date: lore/birthday
+- chat12: japan heat, rain season, trains: travel
+- chat12: winter over summer: contradicts canon season
+- chat12: karaoke latency setup: singing logistics
+- chat12: asking chat how they are: chat-reading
+- chat12: medical trip, pain, healing: health/future
+- chat14: birthday wishes, age, birthday date, extra birthday: canon drop: birthday
+- chat14: superchat thanks, names, memberships, project money: reading chat / donations
+- chat14: overwatch matches, raging at enemy team, custom game: proper name / games
+- chat14: cute, haircut, accessories, skinny jeans, outfit v: canon drop: outfit/appearance
+- chat14: 3 years, 3d live, idol journey, meeting: canon drop: agency
+- chat14: hoodwinked rewatch: proper name
+- chat14: sushi, cake slice, mucus fun fact: physical daily life
+- chat14: wish for viewer: garbled transcript, hope-phrasing
+- chat14: twin tails etymology, spittoon: no clear answer / chat-reading
+- chat14: karaoke tickets, sing later, asmr member stream: future / logistics
+- chat14: 365-day challenge congrats: tied to birthdays
+- chat14: japanese messages, kanji: japanese-language content
+- cold1: being cold, no heating, blankets, back pain: physical daily life
+- cold1: electric heater nerves, pet touching it: devices / pet routine
+- cold1: crossword puzzle, member hints: game / proper names
+- cold1: pet last-name childhood story: childhood history / own name
+- cold1: phone default background: devices
+- cold1: expensive chair, squeaky chair, buying one: buying things
+- cold1: gift wrapping, gift card giver: buying things / physical
+- cold1: pizzly and liger hybrids: muddled fact risk
+- cold1: fish snack red bean paste: what she ate
+- cold1: superchat thanks, shadow bans, youtube issues: reading chat / stream
+- cold1: santa letters, christmas break, schedule: future / logistics
+- cold1: owls huddling like penguins, guardian homework joke: canon drop: owl/lore
+- feelbetter: six-hour-old coffee, being sick, headaches, creamer: physical daily life
+- feelbetter: her test luck, studying wrong area, b plus: physical history / lore duties
+- feelbetter: owning flip-flops, socks too large, kid shoes smelling: physical life / childhood
+- feelbetter: toothbrush, cavities, dentist tv shows: physical daily life
+- feelbetter: manager reminders, thumbnails, schedule: agency / stream logistics
+- feelbetter: chopping garlic, shallots, rice lentil, garlic fingers smell: physical daily life
+- feelbetter: burger chain name, restaurant drives: proper names / physical history
+- feelbetter: convention panel, meet and greets, crowds: events / agency
+- feelbetter: october plans, karaoke list, games, kanji study: future / names / japanese
+- feelbetter: shower length, cold showers: physical daily life
+- feelbetter: family drums, guitar teacher asleep, tutoring nap: family / physical history
+- feelbetter: define civilization, ticket civilization: lore
+- feelbetter: superchat thanks, doctor fee, vocaloid recs, ghost tears joke: chat-reading / lore
+- feelbetter: crow staring hobby going outside: physical life (kept opinion only)
+- kyun: mic/volume checks, stream date impulse, no game plan: stream logistics
+- kyun: awkward talk with regular at pet park: physical daily life
+- kyun: cough, voice issues, vocal rest, doctors, honey, lemons: sick/physical
+- kyun: dormant vs extinct volcano mixup: wrong fact
+- kyun: baking soda volcano, science/book/history fairs: school history, contradicts canon
+- kyun: department store memories, catalog shopping: physical history / brand
+- kyun: show names, rewatching show until final season: proper names
+- kyun: influencer purchases, candy, trampoline buy: buying things / brand
+- kyun: itch test, side sleeper: physical body/sleep
+- kyun: cough drops, sesame chicken nurse story, frying: sick / childhood food
+- kyun: jeans: hating denim, sizes, store help, shoelace trick: buying/body
+- kyun: toddler coughing relatives, karaoke mic cover: family / physical
+- kyun: nail extensions, stick-on nails, guitar with nails: physical body
+- kyun: notification sounds, laptop browser, search ads: devices
+- kyun: guilty gaming with deadlines: contradicts canon 'can't play games'
+- kyun: june plans, japan trip, birthday, 3d live, covers: future/birthday/agency
+- kyun: rice, abc soup, school lunch, choir ice cream: food/school history
+- kyun: sports, asthma, dance, musical theater: physical childhood history
+- kyun: 3d blocking, staff staying silent in studio: agency/3d
+- kyun: superchat thanks, names, birthdays, plushie, gws: superchat/names
+- kyun: death and rebirth in another dimension: lore
+- kyun: chicken cannibalism question tied to owl: canon drop owl
+- kyun: fans' love and pressure: streaming as job
+- kyun: pet name idea, island move, grad school congrats: names / covered by canon
+- kyun: honey pear for throat, runny nose: health / japanese-korean name
+- learn_new_word: rawr xd means i love you in dinosaur: joke / wrong fact
+- learn_new_word: slaps comes from knee slapper: invented etymology
+- learn_new_word: camp means cheesy in british: imprecise definition
+- learn_new_word: snotter as wise person: unclear transcription, risky
+- learn_new_word: w and l, common w: muddled explanation, owl jokes
+- learn_new_word: sending me, i'm weak: overlaps skull emoji chunk
+- learn_new_word: thirst trap, tomato, so i did a thing: weak / skipped
+- learn_new_word: moomer, 6000 years old: lore
+- learn_new_word: nerds / nuts bit: stream joke, no definition
+- learn_new_word: goodbye origin century, kudos, couillon: read aloud from viewers / unsure
+- learn_new_word: strep test, ate rice and kimchi: physical daily life
+- learn_new_word: falling dreams waking her: canon she doesn't dream
+- learn_new_word: fetch, let her cook, several seats: proper names / chat-reading
+- learn_new_word: birthday call, superchats, site redesign: names / stream logistics
+- oh_hi: swimsuit relay, karaoke, outfit reveal: agency / karaoke logistics
+- oh_hi: birthday stream plans, anniversary, august schedule: birthdays / future
+- oh_hi: debuts, member heights, new members' tails: agency / proper names
+- oh_hi: sleep hours, sore body, morning breath, posture: physical daily life
+- oh_hi: fridge freezing, cooking, seasoning, small kitchens: physical daily life
+- oh_hi: grocery store trip, grapes prices, savory pancake: buying / food eaten
+- oh_hi: meeting staff, masks at office, restroom story: agency / physical
+- oh_hi: speaking japanese, writing name in japanese: japanese content
+- oh_hi: pebble self-portrait, gem vibes, mind-in-gutter joke: stream bit
+- oh_hi: debut cringe, auditioning, agency feedback: agency
+- oh_hi: spicy noodles challenge, snack streams, onsen: future plan / physical
+- oh_hi: family not understanding her work, video chat pet: family / pet
+- oh_hi: sleep game app name, superchat thanks, names: proper names / chat-reading
+- ranting: getting lost on field errand, driving family around: physical life / travel
+- ranting: flipped off while driving anecdotes: physical driving history
+- ranting: hiccup comments, x for doubt, chat nitpicking: chat-reading
+- ranting: ear infection, piercing aftercare, gold earrings: physical body / buying
+- ranting: handwriting, hand cramps, laptop notes rule: physical school history
+- ranting: peeking at screens, game names on laptops: proper names
+- ranting: anime merch in public: proper names, canon already covers it
+- ranting: hating lateness and delays: contradicts canon (she is always late)
+- ranting: feathers in hair, multicolor hair, hair accessory: outfit / lore jokes
+- ranting: halloween short, drafts, thighs: agency / body
+- ranting: site redesign, lives and videos split: stream logistics
+- ranting: movie night, panel, schedule, game show: plans / names
+- ranting: superchat birthdays, cold pizza, painter: chat-reading / weak
+- ranting: whistling, armpit noise: physical
+- ranting2: her own driving stories (yellow lights, red-light runners): physical daily life
+- ranting2: animal park, blind deaf dog, rescue animal: physical daily life / pet
+- ranting2: her own bad parking, high beams, honking habits: physical daily life
+- ranting2: motion sickness, theme park game collab, monitor: proper names / games / physical
+- ranting2: popsicle, smoothie, tea, seven hours sleep: physical daily life
+- ranting2: past illness, doctor, exhaustion story: physical history / health
+- ranting2: outfit reveal, song release, agency schedule: future / agency
+- ranting2: superchat thanks, names, birthdays, kids-at-library joke: stream / chat-reading
+- ranting2: folding clothes, misplaced snacks bought, microwave timer: buying / physical life
+- ranting2: singing late at night, pop punk song wish: physical life / future plan
+- ranting2: old typing slang embarrassment with member: proper name / anecdote
+- ranting2: japanese phrases, rolls, karen name, turn signals one-liner: japanese / names / weak
+- ranting2: condescending customers, bakery tongs: garbled transcript / physical habit
+- ranting2: slow walkers on phones: weak, overlaps loud phone chunk
+- season_greeting: cold hands, wet sleeves, sniffles: physical daily life
+- season_greeting: packing, airplanes, airports, parents on planes: travel, canon never traveled
+- season_greeting: petting horses, mushed carrots: physical history
+- season_greeting: holidays favorite time of year: canon doesn't celebrate holidays
+- season_greeting: north pole towns, antarctica, leopard seals: future wishes
+- season_greeting: wireless headphones, adapters, home button phone: devices / brand
+- season_greeting: christmas ham, pescatarian family, grandfather eating: family / name
+- season_greeting: office chair purchase and tips: buying things / brand
+- season_greeting: posture shrimp drawing, teacher comment: physical history / stream bit
+- season_greeting: bloody mary bathroom story: proper name / anecdote not answerable
+- season_greeting: first cell phone vs siblings: canon has no siblings
+- season_greeting: underweight, doctor visits: physical / health history
+- season_greeting: brie sandwich, cast iron, broken wok: cooking / physical life
+- season_greeting: fingernail dream, lucid dream: canon she doesn't dream
+- season_greeting: chat feast, superchat thanks, birthdays: stream / chat-reading
+- season_greeting: karaoke setup, opera, gift exchange, break plans: logistics / future / family

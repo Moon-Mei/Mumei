@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mumei</title>
+<style>
+:root {
+  --bg: #f6f3ee; --panel: #fffdf9; --text: #2b2622; --muted: #8a8078; --line: #e4ddd3;
+  --me: #3d5a80; --me-text: #fff; --her: #efe7dc; --accent: #a0522d; --danger: #b03a2e;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1917; --panel: #24211e; --text: #ece6de; --muted: #9a9088; --line: #3a3530;
+          --me: #4a6a94; --her: #332e29; --accent: #d2875a; --danger: #e0665a; }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+       display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--line);
+         background: var(--panel); }
+header h1 { font-size: 17px; margin: 0; color: var(--accent); }
+nav { display: flex; gap: 4px; margin-left: auto; }
+nav button { background: none; border: 0; color: var(--muted); padding: 6px 10px; border-radius: 8px; cursor: pointer; font: inherit; }
+nav button.on { background: var(--her); color: var(--text); }
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; max-width: 820px; width: 100%; margin: 0 auto; }
+.view { display: none; flex: 1; min-height: 0; flex-direction: column; }
+.view.on { display: flex; }
+.scroll { flex: 1; overflow-y: auto; padding: 16px; }
+.msg { max-width: 80%; margin: 6px 0; padding: 8px 12px; border-radius: 14px; white-space: pre-wrap; word-wrap: break-word; }
+.msg.user { margin-left: auto; background: var(--me); color: var(--me-text); border-bottom-right-radius: 4px; }
+.msg.assistant { background: var(--her); border-bottom-left-radius: 4px; }
+.tag { display: block; font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+.note { text-align: center; color: var(--muted); font-size: 13px; margin: 12px 0; white-space: pre-wrap; }
+.typing::after { content: "▍"; animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.composer { display: flex; gap: 8px; padding: 10px 16px 14px; border-top: 1px solid var(--line); background: var(--panel); }
+textarea, input, select { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line);
+                          border-radius: 10px; padding: 8px 10px; }
+textarea { flex: 1; resize: none; min-height: 42px; max-height: 160px; }
+button.btn { font: inherit; border: 1px solid var(--line); background: var(--panel); color: var(--text);
+             border-radius: 10px; padding: 7px 12px; cursor: pointer; white-space: nowrap; }
+button.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+button.btn.danger { color: var(--danger); }
+button.btn:disabled { opacity: .5; cursor: default; }
+.bar { display: flex; gap: 8px; align-items: center; padding: 8px 16px; font-size: 13px; color: var(--muted); }
+.bar .grow { flex: 1; }
+h2 { font-size: 15px; margin: 18px 0 8px; }
+.row { display: flex; gap: 6px; align-items: center; margin: 6px 0; flex-wrap: wrap; }
+.row input.wide, .row textarea.wide { flex: 1; min-width: 200px; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin: 8px 0; background: var(--panel); }
+.card.archived { opacity: .6; }
+.small { font-size: 12px; color: var(--muted); }
+pre { white-space: pre-wrap; font-size: 12px; background: var(--panel); border: 1px solid var(--line); padding: 10px; border-radius: 10px; }
+.sess { cursor: pointer; }
+.sess:hover { border-color: var(--accent); }
+@media (max-width: 600px) { .msg { max-width: 92%; } nav button { padding: 6px 6px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>mumei</h1>
+  <span id="status" class="small"></span>
+  <nav>
+    <button data-view="chat" class="on">Chat</button>
+    <button data-view="history">Lịch sử</button>
+    <button data-view="memory">Bộ nhớ</button>
+  </nav>
+</header>
+
+<main>
+  <!-- CHAT -->
+  <section id="chat" class="view on">
+    <div id="log" class="scroll"></div>
+    <div class="bar"><span class="grow" id="hint"></span>
+      <button class="btn" id="endBtn" title="Lưu phiên này, cập nhật bộ nhớ, bắt đầu phiên mới">Phiên mới</button></div>
+    <div class="composer">
+      <textarea id="input" rows="1" placeholder="nhắn cho mumei... (Enter gửi, Shift+Enter xuống dòng)"></textarea>
+      <button class="btn primary" id="sendBtn">Gửi</button>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="view">
+    <div class="scroll" id="histBox"></div>
+  </section>
+
+  <!-- MEMORY -->
+  <section id="memory" class="view">
+    <div class="scroll" id="memBox"></div>
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, props = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'class') e.className = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else if (k in e) e[k] = v; else e.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null) e.append(k);
+  return e;
+};
+
+let CFG = {}, seq = 0, busy = false, controller = null, nudgeTimer = null, unread = 0;
+const log = $('#log'), input = $('#input'), sendBtn = $('#sendBtn');
+
+/* ---------- tabs ---------- */
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === b.dataset.view));
+  if (b.dataset.view === 'history') loadHistory();
+  if (b.dataset.view === 'memory') loadMemory();
+});
+
+/* ---------- api helpers ---------- */
+async function api(path, method = 'GET', body) {
+  const r = await fetch(path, { method, headers: body ? { 'Content-Type': 'application/json' } : {},
+                                body: body ? JSON.stringify(body) : undefined });
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
+  return r.json();
+}
+
+// POST that streams NDJSON: {"t": piece} ... {"done": true, "skipped"?: true}
+async function streamPost(path, body, onPiece) {
+  controller = new AbortController();
+  const r = await fetch(path, { method: 'POST', signal: controller.signal,
+    headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
+  const reader = r.body.getReader(), dec = new TextDecoder();
+  let buf = '', last = {};
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    buf += dec.decode(value, { stream: true });
+    let i;
+    while ((i = buf.indexOf('\n')) >= 0) {
+      const line = buf.slice(0, i); buf = buf.slice(i + 1);
+      if (!line.trim()) continue;
+      const ev = JSON.parse(line);
+      if (ev.t) onPiece(ev.t);
+      if (ev.error) addNote('lỗi: ' + ev.error);
+      if (ev.done) last = ev;
+    }
+  }
+  return last;
+}
+
+/* ---------- chat rendering ---------- */
+const KIND = { greet: 'mumei nhắn trước', nudge: 'mumei tự nhắn' };
+function bubble(m) {
+  const b = el('div', { class: 'msg ' + m.role });
+  if (m.kind && KIND[m.kind]) b.append(el('span', { class: 'tag', textContent: KIND[m.kind] }));
+  const body = el('span', { textContent: m.content });
+  b.append(body);
+  b.body = body;
+  return b;
+}
+function addNote(text) { log.append(el('div', { class: 'note', textContent: text })); scrollDown(); }
+function scrollDown() { log.scrollTop = log.scrollHeight; }
+function setBusy(on, label = '') {
+  busy = on;
+  sendBtn.textContent = on ? 'Dừng' : 'Gửi';
+  sendBtn.classList.toggle('primary', !on);
+  $('#endBtn').disabled = on;
+  $('#hint').textContent = label;
+}
+
+async function loadSession(greetIfEmpty) {
+  const s = await api('/api/session');
+  seq = s.seq;
+  log.innerHTML = '';
+  s.messages.forEach(m => log.append(bubble(m)));
+  scrollDown();
+  if (!s.messages.length && greetIfEmpty) await speak('/api/greet', null, 'greet');
+  else scheduleNudge();
+}
+
+// one assistant message; `userText` is already shown by the caller
+async function speak(path, body, kind) {
+  clearNudge();
+  const b = bubble({ role: 'assistant', content: '', kind });
+  b.body.classList.add('typing');
+  let shown = false, text = '';
+  setBusy(true, 'mumei đang gõ...');
+  try {
+    const res = await streamPost(path, body, piece => {
+      if (!shown) { log.append(b); shown = true; }
+      text += piece; b.body.textContent = text; scrollDown();
+    });
+    if (res.skipped) return false;
+    if (!shown && !res.text) addNote('(mumei không trả lời được, thử lại nhé)');
+    if (document.hidden && shown) { unread++; document.title = `(${unread}) mumei`; }
+    return true;
+  } catch (e) {
+    if (e.name !== 'AbortError') addNote('lỗi: ' + e.message);
+    return false;
+  } finally {
+    b.body.classList.remove('typing');
+    controller = null;
+    setBusy(false);
+    if (kind !== 'nudge') scheduleNudge();   // one try per silence; the next one waits for you
+  }
+}
+
+async function send() {
+  if (busy) {                                   // "Dừng"
+    await api('/api/stop', 'POST').catch(() => {});
+    return;
+  }
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = ''; autosize();
+  log.append(bubble({ role: 'user', content: text })); scrollDown();
+  await speak('/api/chat', { message: text });
+}
+
+/* ---------- Mumei speaking on her own ---------- */
+function clearNudge() { if (nudgeTimer) clearTimeout(nudgeTimer); nudgeTimer = null; }
+function scheduleNudge() {
+  clearNudge();
+  if (!log.querySelector('.msg')) return;         // nothing said yet in this session
+  const min = CFG.nudge_min_sec || 180, max = CFG.nudge_max_sec || 480;
+  const wait = (min + Math.random() * (max - min)) * 1000;
+  nudgeTimer = setTimeout(async () => {
+    if (busy || input.value.trim()) return scheduleNudge();   // you're typing: don't interrupt
+    await speak('/api/nudge', null, 'nudge');   // the server decides if she actually says something
+  }, wait);
+}
+input.addEventListener('input', () => { autosize(); if (nudgeTimer) scheduleNudge(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { unread = 0; document.title = 'mumei'; } });
+
+/* ---------- composer ---------- */
+function autosize() { input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 160) + 'px'; }
+input.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!busy) send(); }
+});
+sendBtn.onclick = send;
+
+$('#endBtn').onclick = async () => {
+  clearNudge();
+  setBusy(true, 'đang lưu phiên và cập nhật bộ nhớ (có thể mất 30-60 giây)...');
+  sendBtn.disabled = true;
+  try {
+    const r = await api('/api/end', 'POST');
+    setBusy(false); sendBtn.disabled = false;
+    await loadSession(true);
+    if (r.result) log.prepend(el('div', { class: 'note', textContent: endText(r.result) }));
+  } catch (e) { setBusy(false); sendBtn.disabled = false; addNote('lỗi: ' + e.message); }
+};
+function endText(r) {
+  const why = { manual: 'đã lưu', idle: 'tự lưu vì im lặng lâu', shutdown: 'đã lưu khi tắt' }[r.reason] || 'đã lưu';
+  return `phiên trước ${why} (${r.file})\n` + (r.changes.length ? r.changes.join('\n') : 'bộ nhớ: không có gì mới');
+}
+
+// the server may end the session on its own (idle): notice and switch
+setInterval(async () => {
+  try {
+    const s = await api('/api/state');
+    $('#status').textContent = s.busy && !busy ? 'đang bận...' : '';
+    if (s.seq !== seq && !busy) {
+      await loadSession(false);
+      if (s.last_end && s.last_end.seq === s.seq) addNote(endText(s.last_end));
+    }
+  } catch { $('#status').textContent = 'mất kết nối server'; }
+}, 20000);
+
+/* ---------- history ---------- */
+async function loadHistory() {
+  const box = $('#histBox');
+  box.innerHTML = '';
+  const list = await api('/api/sessions');
+  if (!list.length) { box.append(el('p', { class: 'small', textContent: 'chưa có phiên nào được lưu.' })); return; }
+  list.forEach(s => box.append(el('div', { class: 'card sess', onclick: () => openSession(s.name) },
+    el('div', { textContent: (s.started_at || '').replace('T', ' ') + `  ·  ${s.count} tin` }),
+    el('div', { class: 'small', textContent: s.preview || '(mumei nói trước, bạn chưa nhắn)' }))));
+}
+async function openSession(name) {
+  const box = $('#histBox'), d = await api('/api/sessions/' + name);
+  box.innerHTML = '';
+  box.append(el('div', { class: 'row' }, el('button', { class: 'btn', textContent: '← danh sách', onclick: loadHistory }),
+    el('span', { class: 'small', textContent: `${name} · adapter: ${d.adapter || '?'}` })));
+  d.messages.forEach(m => box.append(bubble(m)));
+}
+
+/* ---------- memory ---------- */
+async function loadMemory(view) {
+  const m = view || await api('/api/memory');
+  const box = $('#memBox');
+  box.innerHTML = '';
+  const act = async (p) => { try { loadMemory(await p); } catch (e) { alert(e.message); } };
+
+  // semantic: facts (+ candidates waiting for more evidence)
+  box.append(el('h2', { textContent: `Về bạn (semantic) · ${m.facts.length}` }));
+  box.append(el('p', { class: 'small', textContent: `tìm theo nghĩa: ${m.embedding} · "candidate" chưa được đưa vào prompt, cần gặp lại thêm lần nữa (hoặc bấm "Xác nhận")` }));
+  const nf = el('input', { class: 'wide', placeholder: 'thêm fact, ví dụ: the user studies IC design' });
+  box.append(el('div', { class: 'row' }, nf,
+    el('button', { class: 'btn primary', textContent: 'Thêm', onclick: () => nf.value.trim() && act(api('/api/memory/facts', 'POST', { fact: nf.value })) })));
+  m.facts.forEach(f => {
+    const inp = el('input', { class: 'wide', value: f.text });
+    const pin = el('input', { type: 'checkbox', checked: !!f.pinned, title: 'ghim: luôn được đưa vào prompt' });
+    const btns = [el('button', { class: 'btn', textContent: 'Lưu', onclick: () => act(api(`/api/memory/facts/${f.id}`, 'PATCH', { fact: inp.value, pinned: pin.checked })) })];
+    if (f.status === 'candidate') btns.push(el('button', { class: 'btn', textContent: 'Xác nhận', onclick: () => act(api(`/api/memory/facts/${f.id}`, 'PATCH', { status: 'fact' })) }));
+    btns.push(el('button', { class: 'btn danger', textContent: 'Xoá', onclick: () => confirm('Xoá fact này?') && act(api(`/api/memory/facts/${f.id}`, 'DELETE')) }));
+    box.append(el('div', { class: 'card' + (f.status === 'candidate' ? ' archived' : '') },
+      el('div', { class: 'row' }, pin, inp, ...btns),
+      el('div', { class: 'small', textContent: `${f.status === 'candidate' ? `candidate (gặp ${f.evidence} lần) · ` : ''}${f.pinned ? 'đã ghim · ' : ''}nguồn: ${f.source} · thêm ${String(f.added).slice(0, 10)}` })));
+  });
+
+  // episodic: events
+  box.append(el('h2', { textContent: `Sự kiện (episodic) · ${m.events.length}` }));
+  box.append(el('p', { class: 'small', textContent: 'open: luôn được nhắc · closed: giữ mãi, chỉ hiện khi bạn nhắc tới đúng chủ đề' }));
+  const et = el('input', { class: 'wide', placeholder: 'ví dụ: circuits exam' }), ed = el('input', { type: 'date' });
+  box.append(el('div', { class: 'row' }, et, ed,
+    el('button', { class: 'btn primary', textContent: 'Thêm', onclick: () => et.value.trim() && act(api('/api/memory/events', 'POST', { title: et.value, date: ed.value })) })));
+  m.events.forEach(e => {
+    const t = el('input', { class: 'wide', value: e.title }), d = el('input', { type: 'date', value: e.date || '' });
+    const st = el('select', {}, ...['open', 'closed'].map(s => el('option', { value: s, textContent: s, selected: s === e.status })));
+    const oc = el('input', { class: 'wide', value: e.outcome || '', placeholder: 'kết quả (khi closed)' });
+    box.append(el('div', { class: 'card' + (e.status === 'closed' ? ' archived' : '') },
+      el('div', { class: 'row' }, t, d, st),
+      el('div', { class: 'row' }, oc,
+        el('button', { class: 'btn', textContent: 'Lưu', onclick: () => act(api(`/api/memory/events/${e.id}`, 'PATCH', { title: t.value, date: d.value, status: st.value, outcome: oc.value })) }),
+        el('button', { class: 'btn danger', textContent: 'Xoá', onclick: () => confirm('Xoá hẳn sự kiện này?') && act(api(`/api/memory/events/${e.id}`, 'DELETE')) })),
+      el('div', { class: 'small', textContent: 'mumei thấy: ' + e.describe })));
+  });
+
+  // episodic: moments + diary (one entry per session)
+  box.append(el('h2', { textContent: `Ký ức (episodic) · ${m.episodes.length}` }));
+  box.append(el('p', { class: 'small', textContent: 'chỉ hiện khi gần nghĩa với điều bạn đang nói; dòng "session" mới nhất là "lần trước nói chuyện"' }));
+  m.episodes.forEach(s => {
+    const ta = el('textarea', { class: 'wide', value: s.text, rows: 2 });
+    box.append(el('div', { class: 'card' }, el('div', { class: 'small', textContent: `${s.day} · ${s.kind}` }),
+      el('div', { class: 'row' }, ta,
+        el('button', { class: 'btn', textContent: 'Lưu', onclick: () => act(api(`/api/memory/episodes/${s.id}`, 'PATCH', { text: ta.value })) }),
+        el('button', { class: 'btn danger', textContent: 'Xoá', onclick: () => confirm('Xoá ký ức này?') && act(api(`/api/memory/episodes/${s.id}`, 'DELETE')) }))));
+  });
+
+  // what the model actually gets
+  box.append(el('h2', { textContent: 'System prompt hiện tại (khi tin nhắn rỗng)' }));
+  if (m.running_summary) box.append(el('p', { class: 'small', textContent: 'tóm tắt đầu phiên này: ' + m.running_summary }));
+  box.append(el('pre', { textContent: m.system_preview }));
+}
+
+/* ---------- start ---------- */
+(async () => {
+  try {
+    CFG = await api('/api/config');
+    $('#hint').textContent = '';
+    await loadSession(true);
+  } catch (e) { addNote('không kết nối được server: ' + e.message); }
+})();
+</script>
+</body>
+</html>

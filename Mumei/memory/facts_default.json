@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "text": "the user's name is moon",
+    "status": "fact",
+    "pinned": true,
+    "evidence": 2,
+    "seen_in": [
+      "20261105_085338",
+      "manual:2026-11-01T12:29:11"
+    ],
+    "episodes": [
+      7
+    ],
+    "source": "manual",
+    "added": "2026-11-01T12:29:11",
+    "updated": "2026-11-05T08:57:29"
+  }
+]

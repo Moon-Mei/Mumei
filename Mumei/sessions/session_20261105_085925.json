@@ -1,0 +1,79 @@
+{
+  "started_at": "2026-11-05T08:59:25",
+  "ended_at": "2026-11-05T09:09:27",
+  "adapter": "C:\\Mumei\\adapters\\Main",
+  "messages": [
+    {
+      "role": "user",
+      "content": "moringgggg"
+    },
+    {
+      "role": "assistant",
+      "content": "hi. um, it's been a couple days. how's your week going?"
+    },
+    {
+      "role": "user",
+      "content": "it been fine, i got a few presentations going up along with some test"
+    },
+    {
+      "role": "assistant",
+      "content": "oh, presentations and tests. um, that's a lot to keep track of. are you doing one today?"
+    },
+    {
+      "role": "user",
+      "content": "almost, my lecturer pick random number for presentation, im going 7"
+    },
+    {
+      "role": "assistant",
+      "content": "seven. okay, got it. um, make sure you have that one ready."
+    },
+    {
+      "role": "user",
+      "content": "i did, i was hoping that i will get chosen to present today, not next week which happened"
+    },
+    {
+      "role": "assistant",
+      "content": "oh, i'm sorry, that's not good. getting a last-minute presentation is definitely not fun. are you going to study for the one you have now?"
+    },
+    {
+      "role": "user",
+      "content": "im thinking to improve my presentation, because i am my one people group, while other either a group of 3 or 4"
+    },
+    {
+      "role": "assistant",
+      "content": "group of three or four is probably easier than one-on-one. unless you really hate public speaking. you can always practice with someone."
+    },
+    {
+      "role": "user",
+      "content": "i do hate public speaking, but i cant let my personal project to be presented by somebody else"
+    },
+    {
+      "role": "assistant",
+      "content": "i understand. it's yours, so it's okay to practice. maybe explain to them why you're nervous, and they'll be like, oh, that's okay, we all get nervous."
+    },
+    {
+      "role": "user",
+      "content": "i started this project (you) a long time before, now i cant let other people take a part of it and talk about it"
+    },
+    {
+      "role": "assistant",
+      "content": "um, you're not the only one. i've never been able to let other people talk about stuff i'm interested in. but if you're interested in it, then you probably should be the one to talk about it."
+    },
+    {
+      "role": "user",
+      "content": "we are selfish right? when i talk about something i interested, i cant stop talking while im more like a silence prefer person"
+    },
+    {
+      "role": "assistant",
+      "content": "yes. everyone has their limits. everyone. some people are like, i only talk about things i'm interested in, and i'm interested in stuff that, for the most part, only people i know are interested in. so yeah. we all have our limits."
+    },
+    {
+      "role": "user",
+      "content": "see you later, it wouldnt be soon i afraid, but next time i will bring more update to you"
+    },
+    {
+      "role": "assistant",
+      "content": "thank you for being so open and honest with me. i really appreciate it. goodbye for now."
+    }
+  ]
+}

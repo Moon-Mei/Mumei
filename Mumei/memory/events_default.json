@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "title": "Presentation Today",
+    "date": "2026-11-06",
+    "when_text": "today",
+    "status": "closed",
+    "outcome": "null",
+    "feeling": "nervous",
+    "notes": [
+      {
+        "day": "2026-11-09",
+        "text": "null"
+      }
+    ],
+    "added": "2026-11-05T09:09:50",
+    "updated": "2026-11-09T08:32:04",
+    "source": "live"
+  },
+  {
+    "id": 2,
+    "title": "Group Presentation",
+    "date": "2026-11-10",
+    "when_text": "after this",
+    "status": "open",
+    "outcome": null,
+    "feeling": "anxious",
+    "notes": [],
+    "added": "2026-11-09T08:33:12",
+    "updated": "2026-11-09T08:33:12",
+    "source": "session_20261109_082458.json"
+  }
+]
