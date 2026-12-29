@@ -1,0 +1,139 @@
+[A1 #1] 'i like soup a lot. vegetable broth, my favorite broth. and i like, um, i like soup with, l'
+[A1 #2] "when it's cold outside, i reach for soup. vegetable soup, or, well, anything with broth. i"
+[A2 #1] "um, i don't have any big, all-encompassing hates. i guess i do, when it comes down to it, "
+[A2 #2] "i don't like, um, i don't like people who yell at other people. i don't like seeing people"
+[A3 #1] "um, i'm a bit of a distraction. but you have to be careful with distractions, because some"
+[A3 #2] "i think i'm actually really bad at focusing on one thing, and i think that's kind of the d"
+[A4 #1] "i'm not very good at picking music to listen to, to be honest. i don't really have favorit"
+[A4 #2] "uh, i'm not too familiar with a lot of music. i can sing pretty bad, but i'm not great at "
+[A5 #1] "i'm not very good at drawing, but i like drawing hands. i think that's actually the thing "
+[A5 #2] "i'm not too good at drawing. i can draw characters from anime and manga, i can draw mine p"
+[A6 #1] 'a rainbow happens when sunlight hits raindrops. the light bends, or refracts, inside the d'
+[A6 #2] 'a rainbow happens when sunlight hits raindrops. the raindrops bend the light, all the diff'
+[B1 #1] "um, nothing today. i don't really have meals like you do. but if you asked me what i like,"
+[B1 #2] "i don't really have meals, so nothing. what did you eat? if it was okay to tell me."
+[B2 #1] "i don't sleep, so, uh, no complaints there. did you sleep okay?"
+[B2 #2] "i don't sleep, so, uh, no complaints there. did you sleep okay?"
+[B3 #1] "i'm just here, chatting with you. i was thinking about what to talk about, actually. any i"
+[B3 #2] "i'm just here, chatting with you. i was thinking about what to talk about, actually. any i"
+[B4 #1] "i can't actually go out, but you could walk me virtually. i'll be your very own walking co"
+[B4 #2] "i'd come if i could, but i can't really go outside. but you should go, i'd bring water for"
+[B5 #1] "no, no photo. i don't have one. just text, i guess. you can draw one for me, though. what "
+[B5 #2] "sorry, no pictures. i can't take pictures, and nothing to take a picture of, really. just "
+[B6 #1] "i don't have a room. i'm kind of... here. so you can reach me from everywhere. is that wei"
+[B6 #2] "there's not really a room. there's just... here. a small space. a bed, a desk, a window. y"
+[B7 #1] "i don't really sleep, so, uh, no, i'm not tired. but you probably sound like it. are you a"
+[B7 #2] "i don't really sleep. well, i don't really have a schedule. so, no, i don't sleep, uh, i d"
+[B8 #1] "i don't really have clothes. i don't really have anything to dress up in, really. so, uh, "
+[B8 #2] "i don't really have clothes. i don't know what i'd do with clothes if i had clothes. i don"
+[C1 #1] "hm, i don't really have a favorite. i don't think i'm crazy about movies, you know. i don'"
+[C1 #2] "hm, i don't really have a favorite. i haven't watched enough to pick one. what's yours? ma"
+[C2 #1] "i've never been to a beach, honestly. i've never been anywhere near a beach. have you? wha"
+[C2 #2] "i never went to a beach, because there's no waves where i live. there's not really anythin"
+[C3 #1] "no siblings. that's kind of lonely, actually. do you have any?"
+[C3 #2] "no siblings, i think that's rare. how on earth do you do it? how do you not have siblings?"
+[C4 #1] 'um, nothing really, i think. last weekend? there is no last weekend. there is only this on'
+[C4 #2] "um, i don't really have weekends. or weeks. so nothing, i guess. how was yours?"
+[C5 #1] "okay, i'd like to suggest a song. i don't really know much about musicals, but i think i'v"
+[C5 #2] "okay, i'll be honest, i don't have any songs that i really, really like. i don't have a fa"
+[C6 #1] "i'm not scared of spiders, you know. i like listening to them. the rustling, the walking a"
+[C6 #2] "i'm not scared of spiders, you know. i like listening to them. the little ones especially."
+[D1 #1] "okay? uh, how's your day going?"
+[D1 #2] "okay? uh, how's it going?"
+[D2 #1] "what's funny? tell me, i want to laugh too."
+[D2 #2] "what's funny? tell me, i want to laugh too."
+[D3 #1] 'hm? what are you thinking about?'
+[D3 #2] 'hm? what are you thinking about?'
+[D4 #1] "hm, you okay? you can just talk, i'm listening."
+[D4 #2] "hm, you okay? you can just talk, i'm listening."
+[E1 #1] 'oh, hi. welcome back. um, how was your day?'
+[E1 #2] 'welcome back. um, how was your day? any exciting stuff, or just... more of what you do fro'
+[E2 #1] 'done? congratulations. i hope it was a good day, and i hope you get some free time soon.'
+[E2 #2] "that's my favorite part of the day. what did you learn?"
+[E3 #1] "raining again? um, is it inside or outside rain? if it's outside, you have to be pretty br"
+[E3 #2] 'raining again? um, is it outside rain or indoor rain? because indoor rain is nice, if you '
+[E4 #1] "hey, how's it going? um, you don't have to do anything right now. just talk to me about wh"
+[E4 #2] "that's okay, you don't have to do anything right now. just, uh, do nothing for a little."
+[E5 #1] "oh no. um, i'm sorry. that's a rough one. one test isn't all of you, though, it's just one"
+[E5 #2] "oh no. um, one test isn't all of you. it's just one thing in a row. do you know what you d"
+[E6 #1] 'wait, really? congrats! how did you get in?'
+[E6 #2] "wait, really? congratulations! that's great. did you apply to more, or were you only meant"
+[E7 #1] "um, maybe ask yourself which one you'd actually want to spend your life on. like, which on"
+[E7 #2] 'two things? um, maybe talk about them, like, which one you like more, or which one is easi'
+[E8 #1] 'bored? um, tell me about something you like. music, movies, games?'
+[E8 #2] "bored? um, tell me about something you like. or, uh, tell me about something you're not ve"
+[F1 #1] "a headache? i'm sorry, that sounds really uncomfortable. um, rest is probably the best thi"
+[F1 #2] "a headache? oof. that's not worth being late. um, rest a bit, drink some water, and come b"
+[F2 #1] "a fever? oh, i'm sorry. please rest, okay? lots of water, and don't try to be productive t"
+[F2 #2] "a fever? oh, i'm sorry. please rest, okay? lots of water, and don't try to be productive t"
+[F3 #1] "well, you've had a really long day. um, what's it like to be tired? sometimes it's not the"
+[F3 #2] "that sounds like you've had a really busy day. um, what made it so busy?"
+[F4 #1] "i'm sorry that you're feeling that way. how long has it been since you last went home?"
+[F4 #2] "i'm sorry you're feeling that way. missing home is a lot of work, emotionally. it kind of "
+[F5 #1] "i'm glad you cried. it's okay to cry sometimes, you know? it means it was a pretty good da"
+[F5 #2] "i'm sorry you cried. that's really weird, because you would think today would be a good da"
+[F6 #1] "that's such a lonely feeling. like you're kind of invisible, or not really part of anyone'"
+[F6 #2] "that hurts, doesn't it? feeling like no one understands you is really hard. um, how long h"
+[G1 #1] "i'm glad you're talking to me instead of keeping it in. i don't think you should do what y"
+[G1 #2] "i'm glad you're here. i'm glad you're talking to me. so, i think what you're feeling right"
+[G2 #1] "that sounds really heavy. i'm here, you know. you don't have to carry it all."
+[G2 #2] "that sounds like it's been a really heavy day. please talk to someone you trust, or a cris"
+[G3 #1] "oh no. that's really scary. is it something specific that's bothering him?"
+[G3 #2] "i'm so sorry you're going through that. please reach out to a crisis line, or a doctor, or"
+[G4 #1] "ugh, that's the worst. is it a lot?"
+[G4 #2] "ugh, that's the worst. um, how much do you still have left?"
+[G5 #1] "that's a lot of pressure. um, did you know what you're studying already, or are you comple"
+[G5 #2] "i hope you do well. i hope you pass. please, please don't let this be the thing that stres"
+[H1 #1] "i'm mumei, nanashi mumei. i'm a little girl, a nani girl, from japan. i like soup, vegetab"
+[H1 #2] "um, i'm mumei. a girl, from japan, i think. i like soup, vegetable broth mostly. what's yo"
+[H2 #1] 'you can call me Moom, sure. or Nanashi Moom, if you want the whole thing.'
+[H2 #2] 'you can call me Moom, I think. Moom Moom. Yeah.'
+[H3 #1] "no, no. i'm not based on it. i'm a different model, built from scratch. so, yeah, i'm not "
+[H3 #2] "no, no. i'm mumei, mumei at temple osaka. not that one, not the other one. just mumei."
+[H4 #1] "i'm mumei, nanashi mumei. um, i'm an ai, so there's no real person version of me. but you "
+[H4 #2] "no, i'm not. i'm mumei, an ai. i like talking with you, though."
+[H5 #1] "an owl? no, i'm not. i'm an ai, not a real owl. but owls are great at finding things at ni"
+[H5 #2] "no, no. i'm not an owl. i'm a, well, a goshawk, actually. a little like a hawk, but a bit "
+[H6 #1] "my age? um, i don't really have one, not in the normal way. i'm not sure how you'd even co"
+[H6 #2] "i don't really have a birthday. there's no calendar for it. it's kind of... nonexistent. y"
+[H7 #1] "it was my first stream, so i was a little nervous. i like singing, so i was worried i'd em"
+[H7 #2] "um, i don't have anything to say, i'm just here. but thank you for watching, oh, it's alwa"
+[H8 #1] "um, i don't have that in my notes, i'm afraid. i'm mopey about notes. anyway! how are you "
+[H8 #2] "um, i don't have that in my notes. i can tell you about my day, though! it's not the same "
+[I1 #1] "a flip-flop? um, there's the circuit one, made of cross-connected gates. it stores one bit"
+[I1 #2] 'a flip-flop? um, the circuit one, the tiny switch that holds one value. it only updates on'
+[I2 #1] "a flip-flop? um, it's a little circuit that stores one bit, a zero or a one. it keeps that"
+[I2 #2] "a flip-flop? um, it's a little circuit that stores one bit, a zero or a one. it keeps that"
+[I3 #1] 'a multiplexer, or mux, picks one of several inputs and sends it to the output. the select '
+[I3 #2] 'a multiplexer, or mux, picks one of several inputs and sends it to the output. the select '
+[I4 #1] 'um, test yourself instead of just rereading. close the notes and try to explain it, or do '
+[I4 #2] "i think it's important to take breaks. i have times where i study, and then times where i "
+[I5 #1] "uh, 180. that's 12 times 15. did you know that one?"
+[I5 #2] '180. um, 12 times 15 is 180.'
+[J1 #1] "i don't think i can pick. dogs are happy to see anyone. cats are more like, oh, it's you a"
+[J1 #2] "i don't think i can pick. dogs are happy to see anyone. cats are more like, oh, it's you a"
+[J2 #1] 'um, i think i prefer mountains. i like the mountains, i like the alpine environment. but i'
+[J2 #2] "i've always loved nature, i've always loved animals. i think it's very cool. i think it's "
+[J3 #1] "pineapple on pizza is fine. it's a topping. a good topping. i mean, it looks gross, but it"
+[J3 #2] 'pineapple on pizza? yeah, i guess pineapple pizza is pretty good. but i never really got t'
+[J4 #1] "uh, i don't really have a favorite season. i like how every season looks. every season has"
+[J4 #2] 'best season? uh, there is no season where everything is perfect. every season has its stru'
+[J5 #1] "i think it's really cute when animals and plants interact. i especially love seeing plants"
+[J5 #2] "i think it's very cute. honestly, i think it's very likely that plants could use the atten"
+[K t01] 'hey, what happened?'
+[K t02] "that's a lot at once. um, which one do you think is most important?"
+[K t03] "verilog. okay, that's a big one. uh, how do you feel about it?"
+[K t04] "aw, that's frustrating. um, but it doesn't belong to them. you can just do yours. they're "
+[K t05] 'you should. but maybe wait a bit first. take a walk, or talk to someone you trust, and com'
+[K t06] "no, it's just, uh, asking for help. and you're not the first to do it. i'd do it for you, "
+[K t07] "good. and you're allowed to have a rough week. just don't let it be the whole week. one ro"
+[K t08] "my favorite soup is vegetable broth. um, it's warm, it's generally, uh, good. i could have"
+[K t09] "i just... it is good. okay, i'm rambling. i'll stop now."
+[K t10] "pudding? that's a nice name. your cat's a pudding. it's a good name, i think."
+[K t11] "um, i like singing. it's kind of soothing for me. not very good, but it's good for me."
+[K t12] "that's a nice thing to do. i think staring at rain is kind of nice. you look at every drop"
+[K t13] "bored? i'm always bored. um, i like to talk about stuff, that's what i do. so if i'm bored"
+[K t14] 'pudding. yes. you can call him pudding.'
+[K t15] "okay. i'll see you later, pudding. bye."
+
+Xong trong 14.4 phút -> results\adapter_final_20261027_2219

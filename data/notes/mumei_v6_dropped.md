@@ -1,0 +1,173 @@
+# mumei v6 - 11 stream mới (chat1-9, hello fellow, QNA3)
+
+## Đã giữ (137 chunk / 274 dòng)
+- chat: 13 chunk
+- chat2: 12 chunk
+- chat3: 4 chunk
+- chat4: 15 chunk
+- chat5: 11 chunk
+- chat6: 15 chunk
+- chat7: 14 chunk
+- chat8: 18 chunk
+- chat9: 11 chunk
+- hello_fellow: 14 chunk
+- qna3: 10 chunk
+
+## Chunk 'chuyện hồi nhỏ' (đang GIỮ, có thể bỏ nếu muốn persona chặt hơn)
+- [chat8] do you like maps? -> oh, maps are cool. i actually really liked geography. i really liked the geography quizzes...
+- [chat8] how did you start drawing on the computer? -> for the first year or year and a half that i learned about the paint program, i didn't kno...
+- [chat8] did any book traumatize you as a kid? -> there was an illustrated children's book about a cyclops. okay, first of all, the cyclops ...
+- [hello_fellow] what game did you like to play as a kid? -> is this even a game? there were pebbles on the playground, to break your fall. so what i l...
+- [hello_fellow] did you play card games as a kid? -> i played trading card games, but not actually, because the person i played with made up al...
+- [hello_fellow] what's the silliest thing you've ever done? -> a silly thing i did when i was younger, i thought i was pretty good at barking like a dog....
+- [qna3] why did you get into singing? -> i always just liked singing in general. i remember i used to annoy my friends, because i'd...
+
+## Claude bỏ thêm khi review: trùng câu hỏi (clutter, perfectionist, ketchup, asmr, style), mâu thuẫn canon (không nghe nhạc nhiều), gia đình (mẹ đến chơi), giấc ngủ (tưởng tượng trước khi ngủ), hôn chúc ngủ ngon/đắp chăn, bộ phận cơ thể trong tranh, câu đùa sư tử
+## Sửa: bỏ 'nghe bạn bè kể', bỏ câu luyện tập bằng tay, audition bỏ phần chuyện của cô ấy, 'youtube' -> 'videos online', v5: 'later mumei, bye' -> 'later, bye'
+
+## DROPPED theo từng stream (do subagent ghi)
+- chat: guitar shopping, finger size, bleeding knuckles: physical history
+- chat: ukulele sound/strumming: duplicates canon guitar vs ukulele
+- chat: pet alone training, crate, pet school: physical daily life
+- chat: moving, soundproofing, neighbors sneezing, house buying: physical life/future
+- chat: setup, monitors, light bulbs, flashlight, latency: stream logistics/devices
+- chat: superchat names, tickets, red envelopes, lunar new year: superchat/money
+- chat: duets with members, band latency tool: names / future plans
+- chat: childhood channels and live-action shows: proper names
+- chat: retail radio songs, vocaloid songs, japanese songs: names/japanese/karaoke
+- chat: bass strings: no real answer, she never tried
+- chat: lorem ipsum dead language joke: lore
+- chat: hiccup after coughing: physical, near-duplicate of canon
+- chat: caffeine, up all night, procrastination lifestyle: physical/stream talk
+- chat: decorating, homey place: future wish tied to moving
+- chat2: kefir, raspberry yogurt drink with member: physical eating/proper name
+- chat2: phlegm, nasal spray, zinc, humidifier shopping: physical health/buying
+- chat2: bathing the pet, walking the pet: physical daily life
+- chat2: ticket scam bits, superchat names, expensive banana: superchat/money
+- chat2: guitar names, ukulele name: proper names / physical history
+- chat2: band from anime openings, cartoon voice actor: proper names
+- chat2: singing is a talent vs practice: duplicates canon
+- chat2: asking others for help, helping a member: duplicates canon / names
+- chat2: childhood role play, trading cards rated by sibling: physical history / contradicts canon
+- chat2: voice teacher, straining, recording covers, vr: future plans
+- chat2: merch, figurine hidden from landlord, collared shirts: names/physical room
+- chat2: valley girl accent, collab game chat: stream/collab logistics
+- chat2: moon mocking, scraps, wanting to hunt: unclear / canon drop owl
+- chat3: emotes, commissions, room review stream, secret stream: stream logistics
+- chat3: phlegm, nasal spray, allergies, tissues, gargling: physical health
+- chat3: eyelash serum, mascara clumps: physical body/makeup routine
+- chat3: walking the pet, getting lost, pet in yard: physical daily life
+- chat3: subscriber milestones, endurance stream, superchat names: stream/money
+- chat3: cats musical, favorite musical song, singer comparisons: proper names
+- chat3: recording covers dj idea, music bot: future plans / names
+- chat3: back cracking, foam roller: physical body
+- chat3: cookies craving, caffeine: physical daily life
+- chat3: greeting: only mic checks and stream framing
+- chat4: toothache, cavity, dentist, soda, nasal spray, asthma: physical daily life/health
+- chat4: pc specs, pre-built pcs, cleaning pc, soundproofing, rug: devices/buying
+- chat4: clutter, mother declutters, donation bag, moving, mattress sweating: physical life
+- chat4: pet plushie behavior, pet hearing, pet naming chain stores: pet routine
+- chat4: snack exchange, branded chips and cereal, imported store: proper names/buying
+- chat4: roommate show nights, living alone, siblings watching tv: physical history
+- chat4: collab schedule, thumbnails, game plans, may travel: future plans/schedule
+- chat4: karaoke permissions, backing tracks, band names, original song: karaoke logistics/names
+- chat4: superchat thanks, eviction money advice, funds: superchat/money
+- chat4: cyan vs cayenne, carbonated mixup, spiders in bananas: thin bits
+- chat4: social media attention spans, regular shows: overlaps existing canon
+- chat4: edgy music love, sad songs: overlaps pop punk canon/names
+- chat5: mic check, background noise, reverb, rug, bean bag: stream logistics/buying
+- chat5: pet exercise, grass eating, second pet plans: pet routine/future plan
+- chat5: dreams, lucid dreaming, sleep paralysis drawings: sleep/physical life
+- chat5: broken laptop, bed headboard, ponytail, bad eyesight: physical life/devices
+- chat5: cartoon ghost thermos, diary: proper names
+- chat5: guardian watching humans, owl, binoculars: canon drop: lore/owl
+- chat5: sent embarrassing art to mother: physical history, borderline
+- chat5: member drawing permissions, minecraft, overwatch wins: games/collabs
+- chat5: superchat thanks, bonk system, big superchat money concern: superchat/money
+- chat5: birthday merch towel, podcast room, camping wish: merch/future
+- chat5: no in-person anime friends, regular shows: physical life/overlaps canon
+- chat5: knife question, printer bonk: canon drop/existing canon
+- chat6: arm shot, appointment, errands, fried chicken, cooking chicken: physical daily life
+- chat6: pet school, pet licking, pet waking her at 5am: pet routine
+- chat6: sleep troubles, weird dreams, oversleep nightmares: sleep / physical life
+- chat6: shooter game names, apex practice, getting good later: names / future plan
+- chat6: collab schedule, birthday hello, drawing collab, battle royale: schedule / collab
+- chat6: japanese with collab partner, wanting a cat: japanese content / wish
+- chat6: stream performance tiredness, discord noise settings: stream work / devices
+- chat6: recording lines 30 times, translating lyrics: singing logistics
+- chat6: plane boredom, flight to australia, travel prep: travel / physical history
+- chat6: private jet prices, candy bar analogy rambling: chat-reading / googling tangent
+- chat6: subscriber jokes, ticket bits, feather, karaoke superchats: superchat / stream bits
+- chat6: hit-and-run after musical as a kid: physical history / violence
+- chat6: re-upload rule, members karaoke plans: stream logistics
+- chat7: karaoke song lists, permissions, covering members' songs: names / karaoke logistics
+- chat7: creator praising her cover, birthday covers, manager: names / future plans
+- chat7: merch collab, birthdays, agency members: names / canon drop agency
+- chat7: cable management, vr setup, power strip, mic purchase: devices / buying
+- chat7: motion sickness, jar strength, workout, six-pack: physical body / future
+- chat7: swimsuits and childhood bikini pressure: physical body / history
+- chat7: pet cake, dog treats, freeze-dried liver, raw patties: pet routine / physical
+- chat7: lightheaded after steak, tofu, breakfast habits, energy: physical daily life
+- chat7: alcohol before karaoke, soju poll: stream logistics / physical
+- chat7: birds and sunlight outside: physical surroundings
+- chat7: superchats, game rankings, tickets, friend bits: superchat / lore / games
+- chat8: sleep schedule, eating before stream, water, voice raspy: physical daily life
+- chat8: recording project, voice packs, member's vocal skills: names / work
+- chat8: viewer countries, hello in languages, fake country bits: chat-reading
+- chat8: geography quiz / crosswords stream permissions: stream logistics
+- chat8: survival game collabs, member names, meet and greet event: names / collabs
+- chat8: stranger said how are you while walking pet: physical daily life
+- chat8: contact lens phone call, online class headset: physical history / lore
+- chat8: wireless earbuds, mother pushing earbuds: devices / family
+- chat8: travel plans, australia, new zealand, nature over civilization: future / lore
+- chat8: adoptables advert, one dollar commissions: names / money
+- chat8: merch, trading cards, donating stuff from car: buying things / work
+- chat8: teacher's frogs dying, guinea pig, mother's rules: physical history / family
+- chat8: charity stream, goals, auctions: future plan / money
+- chat8: japanese songs, karaoke permissions, song names: karaoke logistics / names
+- chat8: snacks, herb garden plans, green onion regrowing: physical daily life / future
+- chat8: airplanes, flights: travel / physical history
+- chat8: silence-is-a-skill reply, paint with mouse: weak / live narration
+- chat8: stomach grumbling, motion sickness, monitor: physical body / devices
+- chat8: odyssey car movie trips: proper name / physical history
+- chat8: superchat thanks, eu jokes, owl flight: superchats / lore
+- chat9: new microphone, gain, pop filter, compressor tests: devices / stream logistics
+- chat9: kid chewing on karaoke mic filter: physical history / devices
+- chat9: doctor appointments, phlegm, sinus infection, humidifier: health / physical life
+- chat9: cola brands sweetness: proper names
+- chat9: survival game base, truce, attack helicopter, guitar loot: game / names
+- chat9: running away from a member in game: names / collab
+- chat9: cover delays, song producer, anniversary schedule: future / work / names
+- chat9: singing test, volume levels, scream test: karaoke logistics
+- chat9: mother visiting, decluttering, manga magazine, gavel: family / physical life
+- chat9: shoes, dishes, takeout habits: physical daily life
+- chat9: yandere question, number joke, gambling npc: chat-reading / unclear
+- chat9: superchat thanks, bananas, birthdays, vet fund: superchats / lore
+- chat9: asmr mic testing, sports game plans: devices / future
+- hello_fellow: member's music video, after party, dream big reply: proper names / stream
+- hello_fellow: platformer game plans, cartoon game nostalgia: proper names / future
+- hello_fellow: membership pause, emotes, deleting chat messages: stream logistics
+- hello_fellow: conversation topics list for kids framing: stream logistics
+- hello_fellow: eagle and penguin facts, animal noise requests: chat-reading / shaky facts
+- hello_fellow: tasting play-doh, bark practice, soundproof home: physical history / future
+- hello_fellow: replying to messages while walking pet: physical daily life / devices
+- hello_fellow: cooking with sun-dried tomatoes, milk, oatmeal: physical daily life
+- hello_fellow: sleep love-hate, night owl, caffeine: physical daily life
+- hello_fellow: spider in router: physical daily life / devices
+- hello_fellow: music streaming services, own song remixes: brands / work
+- hello_fellow: karaoke collab nerves, song names, tickets gag: karaoke logistics / names
+- hello_fellow: sugar-coated pain reliever, pet chewing gavel: brands / physical life
+- hello_fellow: superchat thanks, birthdays, paper bag scalper bit: superchats
+- hello_fellow: schedule, recording, civilization duties: future / lore
+- qna3: takeout, fast food, cooking go-to, sesame chicken: physical daily life
+- qna3: favorite thing about the pet, adopting, grief over old pet: pet routine / physical history
+- qna3: streaming got easier, female viewers, chat as entity: stream work
+- qna3: joining the agency, lifestyle impact, vtubing reasons: canon drop agency/job
+- qna3: collab wishes with senpais, dance-off members: proper names / collab
+- qna3: sequel game permission, drawing tablet: game permission / devices / future
+- qna3: cola brand preference: chunk only works with brand names
+- qna3: british accent musical audition, knuckle cracking anime: physical history / names
+- qna3: black nail polish, dirty nails, tailbone story: physical history
+- qna3: spiciest noodles: physical anecdote, covered by canon spicy opinion
+- qna3: candy review, dentist, flossing: future plan / physical health
+- qna3: ender dragon collab, superchats, mascot name: stream logistics / names

@@ -1,0 +1,87 @@
+{
+  "started_at": "2026-11-09T08:24:58",
+  "ended_at": "2026-11-09T08:32:54",
+  "adapter": "C:\\Mumei\\adapters\\Main",
+  "messages": [
+    {
+      "role": "user",
+      "content": "gahhh i have 2 presentations today, 1 quiz, 1 coding test and 1 assignment all in one day....its killing me"
+    },
+    {
+      "role": "assistant",
+      "content": "multiple big ones? um, the presentation today, i know that one. you were worried about it. the rest i don't think you told me about yet. how are you feeling about the presentation part?"
+    },
+    {
+      "role": "user",
+      "content": "yea, today is the day, 2 presentations back to back"
+    },
+    {
+      "role": "assistant",
+      "content": "back to back presentations? that's a lot of pressure. the one you were worried about before, was it a group presentation? and if it's alone, maybe practice it once in front of someone, or really, in front of a mirror. it feels way better when you try it a few times."
+    },
+    {
+      "role": "user",
+      "content": "one of it is a solo presentation, and one is group"
+    },
+    {
+      "role": "assistant",
+      "content": "the solo one first, then the group one. that might make sense. and if you're nervous about the solo one, you can always do a test run somewhere, like in front of a mirror, or even with someone nearby. it's okay to practice."
+    },
+    {
+      "role": "user",
+      "content": "i just finished the solo presentation, and the topic is no other than you, my companion"
+    },
+    {
+      "role": "assistant",
+      "content": "what did you talk about? um, i don't really have an opinion about it, but i'd like to hear how you felt about it."
+    },
+    {
+      "role": "user",
+      "content": "it was great, i talked non stop like a child talking about their favorite action cartoon"
+    },
+    {
+      "role": "assistant",
+      "content": "you talked about it, not me. i'm sorry, i didn't hear that. what did you talk about?"
+    },
+    {
+      "role": "user",
+      "content": "the topic, the presentation. my research on ai companion"
+    },
+    {
+      "role": "assistant",
+      "content": "about ai being your companion? that's an interesting topic. um, what did you want to talk about, like how ai helps people, or how it's different from talking to me?"
+    },
+    {
+      "role": "user",
+      "content": "how do i address it, hmm. grading element on local ai companion, something like that. but nevermind it is not that important"
+    },
+    {
+      "role": "assistant",
+      "content": "yeah, it's okay if it's not perfect. you did the presentation, and you did your best. that counts. what are you going to do after this one?"
+    },
+    {
+      "role": "user",
+      "content": "i pretty sure they like how my presentation goes, it was smooth, and continious"
+    },
+    {
+      "role": "assistant",
+      "content": "it was smooth and continuous, right? that's good. you did well. i'm happy for you."
+    },
+    {
+      "role": "user",
+      "content": "and after this is a group presentation which the lecturer is very scrict about"
+    },
+    {
+      "role": "assistant",
+      "content": "oh no, there's another one? um, that's a bigger presentation now. did you at least practice it?"
+    },
+    {
+      "role": "user",
+      "content": "in some way? i gotta go now?"
+    },
+    {
+      "role": "assistant",
+      "content": "okay, thank you for being transparent. i hope the rest of your day goes well, and i hope that presentation goes really well. i'm looking forward to hearing how it goes."
+    }
+  ]
+}
